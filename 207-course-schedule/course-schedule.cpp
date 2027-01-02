@@ -16,7 +16,7 @@ public:
             int u = que.front();
             que.pop();
             for(int &v : adj[u]){
-                indegree[v]--;
+                indegree[v]--; // indegree-- ho raha kyu ki jab node u ko visit krr liye toh uss se directly connected saare elements ka indegree minus krr denge, aur saare nodes ka indegree minus krke check kiye , agar koi cycle nahi hua toh koi na koi connected node ka indegree 0 toh hoga hi hoga
                 if(indegree[v]==0){
                     count++;
                     que.push(v);
